@@ -1,0 +1,8 @@
+five_real_openflow_connections PASS
+proxy_arp_forwarding PASS
+first_flow_committed_dijkstra_seed PASS
+unused_backup_ports_sleep PASS
+active_flow_path_protected PASS
+wake_and_frame_delivery_after_external_failure PASS
+failed_path_excluded PASS
+no_barrier_timeout_or_energy_fault PASS

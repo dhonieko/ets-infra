@@ -1,0 +1,6 @@
+# Candidate compatibility profile for Ubuntu 20.04 / Python 3.8 ONLY.
+# Must pass import and live smoke tests before freezing the research environment.
+ryu==4.34
+eventlet==0.30.2
+dnspython==1.16.0
+networkx==2.8.8

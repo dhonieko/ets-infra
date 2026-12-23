@@ -1,0 +1,47 @@
+[
+  {
+    "name": "five_real_openflow_connections",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "proxy_arp_forwarding",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "first_flow_committed_dijkstra_seed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "six_additional_flows_committed_by_aco",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "existing_flow_forwarded_without_new_decision",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "reverse_direction_forwarding",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "pheromone_recorded",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "shadow_all_core_links_active",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "no_barrier_timeout_or_energy_fault",
+    "passed": true,
+    "detail": []
+  }
+]

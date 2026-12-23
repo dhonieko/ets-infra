@@ -1,0 +1,19 @@
+{
+  "upstream": "https://github.com/GNS3/gns3-server/tree/v2.2.55/gns3server/schemas",
+  "sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "schemas/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "schemas/project.py": "8492b064393081b2bd23ceb30094accc7c4a5b9e521b8fa5a0e9a65c0ecd3742",
+    "schemas/custom_adapters.py": "89e804d613dbc11f008e0be9c60aff58285f3ded4838180e388a6377acef7572",
+    "schemas/filter.py": "e2268adf6884c5e0a6b447bb29edf8effa0b3e1d0b2453fdd2a10cb4b9ba9542",
+    "schemas/node.py": "0e7a1949d796f1cbb7f138fc4b0a18639061f6f7991fe84da2897bc5d0254e35",
+    "schemas/docker.py": "20beb8c7d7bc83c60bdcefee2a1f39a73540b6181b30c4c48a0afa8448b2e422",
+    "schemas/label.py": "1323b0319fc972dfbd5939ff81fe374f545dac5fb48e3bdf234b8ebbcb8476ec",
+    "schemas/compute.py": "228de4646426196738b385ce700a1fd8ae31d7d1183cbc52c39ac0efae9cc065",
+    "schemas/link.py": "e29c30f077ff04b8056391d64e3a0b3fcba9726bb8a0937769f85c78b6b023f9",
+    "schemas/ethernet_switch.py": "b47ead77cca5fcc6247fab8c866b7f33f7b419d172da801c0a984c475c9c6a73",
+    "schemas/drawing.py": "20deef108a4caabd5e3c66b701fe9c5aba5bec07fca0025002f7c54452409fb8",
+    "schemas/capabilities.py": "1fdfe6c6220bb3fe36b1844df0b7b4b6eaa171a0f12a30a4e50d17b146b263b5",
+    "schemas/topology.py": "1d31d742d6b483f3a046c15eff487ae066a681f274ea9652bfa2ae45285888ba"
+  }
+}

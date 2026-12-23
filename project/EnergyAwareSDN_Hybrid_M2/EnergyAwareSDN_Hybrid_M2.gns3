@@ -1,0 +1,821 @@
+{
+  "project_id": "f01ce90a-a993-4b27-9d34-87c4d84781c8",
+  "name": "EnergyAwareSDN_Hybrid_M2_v05",
+  "type": "topology",
+  "revision": 9,
+  "version": "2.2.55",
+  "auto_start": false,
+  "auto_close": true,
+  "auto_open": false,
+  "scene_width": 1600,
+  "scene_height": 1100,
+  "show_interface_labels": false,
+  "topology": {
+    "nodes": [
+      {
+        "node_id": "728d036a-18df-530d-9f09-1d7c64b673de",
+        "name": "CTRL",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/controller:0.5",
+          "adapters": 1,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=controller\nSDN_NODE=CTRL\nSDN_DPID=0\nSDN_HOST_ID=0",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 0,
+        "y": -420,
+        "z": 1,
+        "label": {
+          "text": "CTRL",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+        "name": "OVS1",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 6,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=ovs\nSDN_NODE=OVS1\nSDN_DPID=1\nSDN_HOST_ID=1",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": -300,
+        "y": 100,
+        "z": 1,
+        "label": {
+          "text": "OVS1",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "eb874730-ec7b-5baa-839a-996400c7f26e",
+        "name": "OVS2",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 3,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=ovs\nSDN_NODE=OVS2\nSDN_DPID=2\nSDN_HOST_ID=2",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 0,
+        "y": -40,
+        "z": 1,
+        "label": {
+          "text": "OVS2",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "e426bb53-115e-5821-8f3d-1f2fa5073626",
+        "name": "OVS3",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 3,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=ovs\nSDN_NODE=OVS3\nSDN_DPID=3\nSDN_HOST_ID=3",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 0,
+        "y": 150,
+        "z": 1,
+        "label": {
+          "text": "OVS3",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+        "name": "OVS4",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 6,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=ovs\nSDN_NODE=OVS4\nSDN_DPID=4\nSDN_HOST_ID=4",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 300,
+        "y": 100,
+        "z": 1,
+        "label": {
+          "text": "OVS4",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "8bdc2f16-376c-5a55-859b-1f03173b6cc5",
+        "name": "OVS5",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 3,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=ovs\nSDN_NODE=OVS5\nSDN_DPID=5\nSDN_HOST_ID=5",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 0,
+        "y": 340,
+        "z": 1,
+        "label": {
+          "text": "OVS5",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "3284111c-1a9a-5b23-894e-fc465335bfb5",
+        "name": "h1",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 2,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=host\nSDN_NODE=h1\nSDN_DPID=1\nSDN_HOST_ID=1",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": -550,
+        "y": 30,
+        "z": 1,
+        "label": {
+          "text": "h1",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "318fba20-c4e7-5422-bd29-5522c910ec63",
+        "name": "h2",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 2,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=host\nSDN_NODE=h2\nSDN_DPID=2\nSDN_HOST_ID=2",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": -550,
+        "y": 190,
+        "z": 1,
+        "label": {
+          "text": "h2",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "f6d7a11a-e2ed-5412-a4c1-b5ac18a12513",
+        "name": "h3",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 2,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=host\nSDN_NODE=h3\nSDN_DPID=3\nSDN_HOST_ID=3",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 550,
+        "y": 30,
+        "z": 1,
+        "label": {
+          "text": "h3",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "631358cd-1fa2-538c-a40b-0998132ca552",
+        "name": "h4",
+        "node_type": "docker",
+        "compute_id": "local",
+        "console_type": "telnet",
+        "console_auto_start": false,
+        "properties": {
+          "image": "sdn-lab/node:0.5",
+          "adapters": 2,
+          "start_command": "/opt/sdn/bin/node_console.sh",
+          "environment": "SDN_LAB_ID=energy-sdn-v05\nSDN_PROJECT_ID=f01ce90a-a993-4b27-9d34-87c4d84781c8\nSDN_ROLE=host\nSDN_NODE=h4\nSDN_DPID=4\nSDN_HOST_ID=4",
+          "extra_volumes": [
+            "/var/log/sdn"
+          ]
+        },
+        "symbol": ":/symbols/docker_guest.svg",
+        "x": 550,
+        "y": 190,
+        "z": 1,
+        "label": {
+          "text": "h4",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        },
+        "port_name_format": "eth{0}"
+      },
+      {
+        "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+        "name": "OOB-SW",
+        "node_type": "ethernet_switch",
+        "compute_id": "local",
+        "properties": {
+          "ports_mapping": [
+            {
+              "name": "Ethernet0",
+              "port_number": 0,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet1",
+              "port_number": 1,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet2",
+              "port_number": 2,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet3",
+              "port_number": 3,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet4",
+              "port_number": 4,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet5",
+              "port_number": 5,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet6",
+              "port_number": 6,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet7",
+              "port_number": 7,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet8",
+              "port_number": 8,
+              "type": "access",
+              "vlan": 1
+            },
+            {
+              "name": "Ethernet9",
+              "port_number": 9,
+              "type": "access",
+              "vlan": 1
+            }
+          ]
+        },
+        "symbol": ":/symbols/ethernet_switch.svg",
+        "x": 0,
+        "y": -260,
+        "z": 1,
+        "label": {
+          "text": "OOB-SW management only",
+          "x": 0,
+          "y": -25,
+          "rotation": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "link_id": "f0d92e12-8907-5b7b-99f0-85a32b64b596",
+        "nodes": [
+          {
+            "node_id": "728d036a-18df-530d-9f09-1d7c64b673de",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "ea246ad6-1511-5f75-80b5-46f750954f1a",
+        "nodes": [
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 1
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "8565d123-facd-53f8-8a09-f2bbcf48a996",
+        "nodes": [
+          {
+            "node_id": "eb874730-ec7b-5baa-839a-996400c7f26e",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 2
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "8e03b52f-27bd-52d7-877d-ec37943138bb",
+        "nodes": [
+          {
+            "node_id": "e426bb53-115e-5821-8f3d-1f2fa5073626",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 3
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "09450d6f-9208-5371-82cc-eb840d2c0e66",
+        "nodes": [
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 4
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "484559d1-0cc3-577f-9438-aa913b6c1c17",
+        "nodes": [
+          {
+            "node_id": "8bdc2f16-376c-5a55-859b-1f03173b6cc5",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 5
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "cd86191d-a68a-511d-a829-a0a94f10a2a9",
+        "nodes": [
+          {
+            "node_id": "3284111c-1a9a-5b23-894e-fc465335bfb5",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 6
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "496ff17f-5493-5014-887b-43a50a059b92",
+        "nodes": [
+          {
+            "node_id": "318fba20-c4e7-5422-bd29-5522c910ec63",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 7
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "d0b3b7e4-5d2b-5530-83f1-37f6079eb644",
+        "nodes": [
+          {
+            "node_id": "f6d7a11a-e2ed-5412-a4c1-b5ac18a12513",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 8
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "08d58d13-eec1-5437-8b57-5d0607faeb0b",
+        "nodes": [
+          {
+            "node_id": "631358cd-1fa2-538c-a40b-0998132ca552",
+            "adapter_number": 0,
+            "port_number": 0
+          },
+          {
+            "node_id": "79872462-2012-5a86-96d6-4e2b93fa5ffb",
+            "adapter_number": 0,
+            "port_number": 9
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#8b95a5",
+          "width": 1,
+          "type": 2
+        }
+      },
+      {
+        "link_id": "f7d0f716-d1b5-506c-b38a-a2e994c79a14",
+        "nodes": [
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 3,
+            "port_number": 0
+          },
+          {
+            "node_id": "eb874730-ec7b-5baa-839a-996400c7f26e",
+            "adapter_number": 1,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "4be5d884-5334-5c20-8c69-c9046755b60f",
+        "nodes": [
+          {
+            "node_id": "eb874730-ec7b-5baa-839a-996400c7f26e",
+            "adapter_number": 2,
+            "port_number": 0
+          },
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 3,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "e9073012-a294-59fb-a4ee-7b2d5712a97c",
+        "nodes": [
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 4,
+            "port_number": 0
+          },
+          {
+            "node_id": "e426bb53-115e-5821-8f3d-1f2fa5073626",
+            "adapter_number": 1,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "cd07f6d5-21e9-55fe-805c-36deb4aa5c82",
+        "nodes": [
+          {
+            "node_id": "e426bb53-115e-5821-8f3d-1f2fa5073626",
+            "adapter_number": 2,
+            "port_number": 0
+          },
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 4,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "355ff1c8-3ba1-5612-8d6a-c82df468b9a5",
+        "nodes": [
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 5,
+            "port_number": 0
+          },
+          {
+            "node_id": "8bdc2f16-376c-5a55-859b-1f03173b6cc5",
+            "adapter_number": 1,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "1ae4978e-160d-5111-bea9-cf709961ae05",
+        "nodes": [
+          {
+            "node_id": "8bdc2f16-376c-5a55-859b-1f03173b6cc5",
+            "adapter_number": 2,
+            "port_number": 0
+          },
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 5,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "e3555c99-d361-5416-9fe5-556cddcfa024",
+        "nodes": [
+          {
+            "node_id": "3284111c-1a9a-5b23-894e-fc465335bfb5",
+            "adapter_number": 1,
+            "port_number": 0
+          },
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 1,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "bd15bb3f-0be4-5c46-8138-366a05eee561",
+        "nodes": [
+          {
+            "node_id": "318fba20-c4e7-5422-bd29-5522c910ec63",
+            "adapter_number": 1,
+            "port_number": 0
+          },
+          {
+            "node_id": "97aff98a-c717-582f-8e17-874c1bed6606",
+            "adapter_number": 2,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "42bdab0f-37d5-5920-8671-e50875abc1f2",
+        "nodes": [
+          {
+            "node_id": "f6d7a11a-e2ed-5412-a4c1-b5ac18a12513",
+            "adapter_number": 1,
+            "port_number": 0
+          },
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 1,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      },
+      {
+        "link_id": "32ecb251-8ba0-56db-9b18-3afe3b58d60b",
+        "nodes": [
+          {
+            "node_id": "631358cd-1fa2-538c-a40b-0998132ca552",
+            "adapter_number": 1,
+            "port_number": 0
+          },
+          {
+            "node_id": "de5c735d-1d05-590b-8d57-34962be1f92d",
+            "adapter_number": 2,
+            "port_number": 0
+          }
+        ],
+        "suspend": false,
+        "link_type": "ethernet",
+        "link_style": {
+          "color": "#2670b7",
+          "width": 2,
+          "type": 1
+        }
+      }
+    ],
+    "drawings": [],
+    "computes": []
+  }
+}

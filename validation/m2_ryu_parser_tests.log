@@ -1,0 +1,19 @@
+test_actual_flow_matches_and_serialized_messages (test_m2_ryu.RyuTests) ... ok
+test_confirmed_expired_flow_is_removed (test_m2_ryu.RyuTests) ... ok
+test_dijkstra_ablation_never_uses_ants (test_m2_ryu.RyuTests) ... ok
+test_external_failure_resets_affinity_and_seed (test_m2_ryu.RyuTests) ... ok
+test_first_udp_flow_seeds_then_second_uses_aco (test_m2_ryu.RyuTests) ... ok
+test_live_flow_affinity_survives_35_seconds (test_m2_ryu.RyuTests) ... ok
+test_maintenance_logs_pheromone (test_m2_ryu.RyuTests) ... ok
+test_missing_telemetry_never_installs (test_m2_ryu.RyuTests) ... ok
+test_new_flow_avoids_saturated_seed_path (test_m2_ryu.RyuTests) ... ok
+test_no_packet_release_before_all_barriers (test_m2_ryu.RyuTests) ... ok
+test_reward_only_after_confirmation (test_m2_ryu.RyuTests) ... ok
+test_same_flow_reuses_path_under_congestion (test_m2_ryu.RyuTests) ... ok
+test_shadow_never_sends_portmod (test_m2_ryu.RyuTests) ... ok
+test_stale_cookie_snapshot_cannot_expire_affinity (test_m2_ryu.RyuTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.055s
+
+OK

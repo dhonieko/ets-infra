@@ -1,0 +1,10 @@
+five_real_openflow_connections PASS
+proxy_arp_forwarding PASS
+first_flow_committed_dijkstra_seed PASS
+unused_backup_ports_sleep PASS
+active_flow_path_protected PASS
+counter_threshold_wakes_spare PASS
+seed_path_still_saturated_at_new_flow PASS
+new_flow_uses_awakened_spare PASS
+spare_flow_selected_by_aco PASS
+no_barrier_timeout_or_energy_fault PASS

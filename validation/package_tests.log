@@ -1,0 +1,18 @@
+test_compute_id_propagates (test_package.PackageTests.test_compute_id_propagates) ... ok
+test_duplicate_port_rejected (test_package.PackageTests.test_duplicate_port_rejected) ... ok
+test_host_addresses_match_controller_registry (test_package.PackageTests.test_host_addresses_match_controller_registry) ... ok
+test_hybrid_images_and_project_selectors_match (test_package.PackageTests.test_hybrid_images_and_project_selectors_match) ... ok
+test_invalid_ovs_rejected (test_package.PackageTests.test_invalid_ovs_rejected) ... ok
+test_invalid_role_rejected (test_package.PackageTests.test_invalid_role_rejected) ... ok
+test_iperf_error_rejected (test_package.PackageTests.test_iperf_error_rejected) ... ok
+test_management_never_added_to_bridge (test_package.PackageTests.test_management_never_added_to_bridge) ... ok
+test_ovs_dpid_and_ofport_requests (test_package.PackageTests.test_ovs_dpid_and_ofport_requests) ... ok
+test_qos_parser_synthetic_fixture (test_package.PackageTests.test_qos_parser_synthetic_fixture) ... ok
+test_startup_for_all_nodes (test_package.PackageTests.test_startup_for_all_nodes) ... ok
+test_valid_project (test_package.PackageTests.test_valid_project) ... ok
+test_wrong_data_port_rejected (test_package.PackageTests.test_wrong_data_port_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.020s
+
+OK

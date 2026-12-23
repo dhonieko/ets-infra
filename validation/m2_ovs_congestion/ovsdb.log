@@ -1,0 +1,4 @@
+2026-10-20T14:11:20Z|00001|ovsdb_server|INFO|ovsdb-server (Open vSwitch) 3.3.0
+2026-10-20T14:11:30Z|00002|memory|INFO|11392 kB peak resident set size after 10.0 seconds
+2026-10-20T14:11:30Z|00003|memory|INFO|atoms:1577 cells:1630 json-caches:1 monitors:2 n-weak-refs:0 sessions:1
+2026-10-20T14:11:32Z|00004|fatal_signal|WARN|terminating with signal 15 (Terminated)

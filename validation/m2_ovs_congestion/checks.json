@@ -1,0 +1,49 @@
+[
+  {
+    "name": "five_real_openflow_connections",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "proxy_arp_forwarding",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "first_flow_committed_dijkstra_seed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "unused_backup_ports_sleep",
+    "passed": true,
+    "detail": {
+      "L1": "ACTIVE",
+      "L2": "ACTIVE",
+      "L3": "SLEEP",
+      "L4": "SLEEP",
+      "L5": "SLEEP",
+      "L6": "SLEEP"
+    }
+  },
+  {
+    "name": "active_flow_path_protected",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "counter_threshold_wakes_spare",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "name": "new_flow_uses_awakened_spare",
+    "passed": false,
+    "detail": null
+  },
+  {
+    "name": "unhandled_failure",
+    "passed": false,
+    "detail": "new_flow_uses_awakened_spare"
+  }
+]

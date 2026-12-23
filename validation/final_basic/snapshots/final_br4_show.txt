@@ -1,0 +1,29 @@
+OFPT_FEATURES_REPLY (OF1.3) (xid=0x2): dpid:0000000000000004
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS
+OFPST_PORT_DESC reply (OF1.3) (xid=0x3):
+ 1(s4p1): addr:aa:55:aa:55:00:14
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ 2(s4p2): addr:aa:55:aa:55:00:15
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ 3(s4p3): addr:aa:55:aa:55:00:09
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ 4(s4p4): addr:aa:55:aa:55:00:0d
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ 5(s4p5): addr:aa:55:aa:55:00:11
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ LOCAL(br4): addr:a6:b7:a9:9d:b1:4a
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.3) (xid=0x5): frags=normal miss_send_len=0

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/runtime_tests/run_m2_ovs.py", line 92, in main
+    check('new_flow_uses_awakened_spare', any(r['src_port'] == '10200' and r['path'] != '1-2-4' for r in lab.read_csv('routes')))
+  File "/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/runtime_tests/run_m2_ovs.py", line 28, in check
+    raise AssertionError(name)
+AssertionError: new_flow_uses_awakened_spare

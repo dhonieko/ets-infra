@@ -1,0 +1,566 @@
+{
+  "checks": [
+    {
+      "name": "official_topology_schema",
+      "passed": true
+    },
+    {
+      "name": "11_unique_nodes",
+      "passed": true
+    },
+    {
+      "name": "20_unique_links",
+      "passed": true
+    },
+    {
+      "name": "node_schema_CTRL",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OVS1",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OVS2",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OVS3",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OVS4",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OVS5",
+      "passed": true
+    },
+    {
+      "name": "node_schema_h1",
+      "passed": true
+    },
+    {
+      "name": "node_schema_h2",
+      "passed": true
+    },
+    {
+      "name": "node_schema_h3",
+      "passed": true
+    },
+    {
+      "name": "node_schema_h4",
+      "passed": true
+    },
+    {
+      "name": "node_schema_OOB-SW",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_f0d92e12-8907-5b7b-99f0-85a32b64b596",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_CTRL_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_CTRL_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_0",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_0",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_CTRL",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_ea246ad6-1511-5f75-80b5-46f750954f1a",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_1",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_1",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_OVS1",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_8565d123-facd-53f8-8a09-f2bbcf48a996",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS2_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS2_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_2",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_2",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_OVS2",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_8e03b52f-27bd-52d7-877d-ec37943138bb",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS3_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS3_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_3",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_3",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_OVS3",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_09450d6f-9208-5371-82cc-eb840d2c0e66",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_4",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_4",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_OVS4",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_484559d1-0cc3-577f-9438-aa913b6c1c17",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS5_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS5_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_5",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_5",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_OVS5",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_cd86191d-a68a-511d-a829-a0a94f10a2a9",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h1_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h1_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_6",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_6",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_h1",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_496ff17f-5493-5014-887b-43a50a059b92",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h2_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h2_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_7",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_7",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_h2",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_d0b3b7e4-5d2b-5530-83f1-37f6079eb644",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h3_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h3_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_8",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_8",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_h3",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_08d58d13-eec1-5437-8b57-5d0607faeb0b",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h4_0",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h4_0",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OOB-SW_9",
+      "passed": true
+    },
+    {
+      "name": "switch_adapter_9",
+      "passed": true
+    },
+    {
+      "name": "only_eth0_on_oob_h4",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_f7d0f716-d1b5-506c-b38a-a2e994c79a14",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_3",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_3",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS2_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS2_1",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_f7d0f716-d1b5-506c-b38a-a2e994c79a14",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_4be5d884-5334-5c20-8c69-c9046755b60f",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS2_2",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS2_2",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_3",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_3",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_4be5d884-5334-5c20-8c69-c9046755b60f",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_e9073012-a294-59fb-a4ee-7b2d5712a97c",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_4",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_4",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS3_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS3_1",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_e9073012-a294-59fb-a4ee-7b2d5712a97c",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_cd07f6d5-21e9-55fe-805c-36deb4aa5c82",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS3_2",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS3_2",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_4",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_4",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_cd07f6d5-21e9-55fe-805c-36deb4aa5c82",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_355ff1c8-3ba1-5612-8d6a-c82df468b9a5",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_5",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_5",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS5_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS5_1",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_355ff1c8-3ba1-5612-8d6a-c82df468b9a5",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_1ae4978e-160d-5111-bea9-cf709961ae05",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS5_2",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS5_2",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_5",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_5",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_1ae4978e-160d-5111-bea9-cf709961ae05",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_e3555c99-d361-5416-9fe5-556cddcfa024",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h1_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h1_1",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_1",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_e3555c99-d361-5416-9fe5-556cddcfa024",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_bd15bb3f-0be4-5c46-8138-366a05eee561",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h2_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h2_1",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS1_2",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS1_2",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_bd15bb3f-0be4-5c46-8138-366a05eee561",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_42bdab0f-37d5-5920-8671-e50875abc1f2",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h3_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h3_1",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_1",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_42bdab0f-37d5-5920-8671-e50875abc1f2",
+      "passed": true
+    },
+    {
+      "name": "two_endpoints_32ecb251-8ba0-56db-9b18-3afe3b58d60b",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_h4_1",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_h4_1",
+      "passed": true
+    },
+    {
+      "name": "exclusive_endpoint_OVS4_2",
+      "passed": true
+    },
+    {
+      "name": "adapter_range_OVS4_2",
+      "passed": true
+    },
+    {
+      "name": "no_eth0_in_data_32ecb251-8ba0-56db-9b18-3afe3b58d60b",
+      "passed": true
+    },
+    {
+      "name": "exact_controller_port_mapping",
+      "passed": true
+    },
+    {
+      "name": "all_10_nodes_have_oob",
+      "passed": true
+    },
+    {
+      "name": "all_nodes_stopped_on_open",
+      "passed": true
+    },
+    {
+      "name": "persistent_results_all_containers",
+      "passed": true
+    },
+    {
+      "name": "10_automatic_startup_commands",
+      "passed": true
+    },
+    {
+      "name": "portable_archive_matches_project",
+      "passed": true
+    }
+  ],
+  "passed": 140,
+  "failed": 0
+}

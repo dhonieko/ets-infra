@@ -1,0 +1,104 @@
+{
+  "recorded_utc": "2026-10-20T14:18:17.647911+00:00",
+  "versions": {
+    "python": "3.8.20",
+    "ryu": "4.34",
+    "eventlet": "0.30.2"
+  },
+  "ovs_version": "ovs-vsctl (Open vSwitch) 3.3.0\nDB Schema 8.5.0\n",
+  "unit_tests": {
+    "controller_offline": 64,
+    "package": 13,
+    "ryu_real_parser": 14
+  },
+  "structural_checks": 140,
+  "ovs_runs": [
+    {
+      "scenario": "basic",
+      "passed": 9,
+      "failed": 0,
+      "committed_routes": [
+        {
+          "stage": "COMMITTED_DIJKSTRA_SEED",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_DIJKSTRA_SEED",
+          "path": "4-3-1"
+        }
+      ],
+      "min_modeled_power_w": 116.0,
+      "profile": "fast accelerated timing; OVS dummy/TCP, not GNS3"
+    },
+    {
+      "scenario": "sleep_wake",
+      "passed": 8,
+      "failed": 0,
+      "committed_routes": [
+        {
+          "stage": "COMMITTED_DIJKSTRA_SEED",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_DIJKSTRA_SEED",
+          "path": "1-3-4"
+        }
+      ],
+      "min_modeled_power_w": 107.9,
+      "profile": "fast accelerated timing; OVS dummy/TCP, not GNS3"
+    },
+    {
+      "scenario": "congestion",
+      "passed": 10,
+      "failed": 0,
+      "committed_routes": [
+        {
+          "stage": "COMMITTED_DIJKSTRA_SEED",
+          "path": "1-2-4"
+        },
+        {
+          "stage": "COMMITTED_ACO",
+          "path": "1-3-4"
+        }
+      ],
+      "min_modeled_power_w": 108.8,
+      "profile": "fast accelerated timing; OVS dummy/TCP, not GNS3"
+    }
+  ],
+  "docker_build_tested": false,
+  "gns3_tested": false,
+  "qos_measured": false,
+  "physical_power_measured": false,
+  "sha256": {
+    "m1.py": "ab3db8e9783452d305ed97724aa701b24b105fd5a16a9c32211e222a2948ff90",
+    "energy_core.py": "39924659723be3d80b99cfa5b36c31700487460e398a4218d388d2a13070043b",
+    "aco_core.py": "327e5ec233619cd01ac22031a603d95c4e7ef822cdf0aa557de5998d50e177d1",
+    "core.py": "4c18ae57cc6d39534e92ef74ae18e420d7110ec4818cb66a1c6535ca0b91e02b",
+    "m2.py": "7c707065e4d78e2cbf48f4d2b707467669b9f0a7c11629e82040730db547f993",
+    "m0.py": "e6c57d0bc31615fe1c4a967e5ba44b1dfbf03b0767e75a3c2b1ff02384d05055"
+  }
+}

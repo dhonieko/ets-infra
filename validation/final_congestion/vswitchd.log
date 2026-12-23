@@ -1,0 +1,482 @@
+2026-10-20T14:17:18Z|00001|ovs_numa|INFO|Discovered 9 CPU cores on NUMA node 0
+2026-10-20T14:17:18Z|00002|ovs_numa|INFO|Discovered 1 NUMA nodes and 9 CPU cores
+2026-10-20T14:17:18Z|00003|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00004|netlink_notifier|WARN|could not create netlink socket: Operation not permitted
+2026-10-20T14:17:18Z|00005|reconnect|INFO|tcp:127.0.0.1:50785: connecting...
+2026-10-20T14:17:18Z|00006|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00007|reconnect|INFO|tcp:127.0.0.1:50785: connected
+2026-10-20T14:17:18Z|00008|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00009|netlink_notifier|WARN|could not create netlink socket: Operation not permitted
+2026-10-20T14:17:18Z|00010|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00011|netlink_notifier|WARN|could not create netlink socket: Operation not permitted
+2026-10-20T14:17:18Z|00012|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00013|netlink_socket|ERR|fcntl: Operation not permitted
+2026-10-20T14:17:18Z|00014|netlink_notifier|WARN|could not create netlink socket: Operation not permitted
+2026-10-20T14:17:18Z|00015|bridge|INFO|ovs-vswitchd (Open vSwitch) 3.3.0
+2026-10-20T14:17:18Z|00016|dpif_netdev_extract|INFO|Default MFEX Extract implementation is scalar.
+2026-10-20T14:17:18Z|00017|dpif_netdev_impl|INFO|Default DPIF implementation is dpif_scalar.
+2026-10-20T14:17:18Z|00018|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports recirculation
+2026-10-20T14:17:18Z|00019|ofproto_dpif|INFO|dummy@ovs-dummy: VLAN header stack length probed as 1
+2026-10-20T14:17:18Z|00020|ofproto_dpif|INFO|dummy@ovs-dummy: MPLS label stack length probed as 3
+2026-10-20T14:17:18Z|00021|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports truncate action
+2026-10-20T14:17:18Z|00022|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports unique flow ids
+2026-10-20T14:17:18Z|00023|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports clone action
+2026-10-20T14:17:18Z|00024|ofproto_dpif|INFO|dummy@ovs-dummy: Max sample nesting level probed as 10
+2026-10-20T14:17:18Z|00025|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports eventmask in conntrack action
+2026-10-20T14:17:18Z|00026|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_clear action
+2026-10-20T14:17:18Z|00027|ofproto_dpif|INFO|dummy@ovs-dummy: Max dp_hash algorithm probed to be 1
+2026-10-20T14:17:18Z|00028|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports check_pkt_len action
+2026-10-20T14:17:18Z|00029|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports timeout policy in conntrack action
+2026-10-20T14:17:18Z|00030|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_zero_snat
+2026-10-20T14:17:18Z|00031|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports add_mpls action
+2026-10-20T14:17:18Z|00032|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_state
+2026-10-20T14:17:18Z|00033|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_zone
+2026-10-20T14:17:18Z|00034|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_mark
+2026-10-20T14:17:18Z|00035|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_label
+2026-10-20T14:17:18Z|00036|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_state_nat
+2026-10-20T14:17:18Z|00037|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_orig_tuple
+2026-10-20T14:17:18Z|00038|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports ct_orig_tuple6
+2026-10-20T14:17:18Z|00039|ofproto_dpif|INFO|dummy@ovs-dummy: Datapath supports IPv6 ND Extensions
+2026-10-20T14:17:18Z|00040|ofproto_dpif_upcall|INFO|Setting n-handler-threads to 6, setting n-revalidator-threads to 3
+2026-10-20T14:17:18Z|00041|ofproto_dpif_upcall|INFO|Starting 9 threads
+2026-10-20T14:17:18Z|00042|dpif_netdev|INFO|pmd-rxq-affinity isolates PMD core
+2026-10-20T14:17:18Z|00043|dpif_netdev|INFO|PMD auto load balance interval set to 1 mins
+2026-10-20T14:17:18Z|00044|dpif_netdev|INFO|PMD auto load balance improvement threshold set to 25%
+2026-10-20T14:17:18Z|00045|dpif_netdev|INFO|PMD auto load balance load threshold set to 95%
+2026-10-20T14:17:18Z|00046|dpif_netdev|INFO|PMD auto load balance is disabled.
+2026-10-20T14:17:18Z|00047|dpif_netdev|INFO|Default PMD thread max sleep:    0 us.
+2026-10-20T14:17:18Z|00048|bridge|INFO|bridge br1: added interface br1 on port 65534
+2026-10-20T14:17:18Z|00049|bridge|INFO|bridge br1: using datapath ID 0000000000000001
+2026-10-20T14:17:18Z|00050|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00051|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00052|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00053|bridge|INFO|bridge br2: added interface br2 on port 65534
+2026-10-20T14:17:18Z|00054|bridge|INFO|bridge br2: using datapath ID 0000000000000002
+2026-10-20T14:17:18Z|00055|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00056|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00057|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00058|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00059|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00060|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00061|bridge|INFO|bridge br3: added interface br3 on port 65534
+2026-10-20T14:17:18Z|00062|bridge|INFO|bridge br3: using datapath ID 0000000000000003
+2026-10-20T14:17:18Z|00063|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00064|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00065|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00066|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00067|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00068|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00069|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00070|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00071|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00072|bridge|INFO|bridge br4: added interface br4 on port 65534
+2026-10-20T14:17:18Z|00073|bridge|INFO|bridge br4: using datapath ID 0000000000000004
+2026-10-20T14:17:18Z|00074|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00075|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00076|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00077|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00078|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00079|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00080|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00081|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00082|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00083|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00084|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00085|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00086|bridge|INFO|bridge br5: added interface br5 on port 65534
+2026-10-20T14:17:18Z|00087|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00088|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00089|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00090|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00091|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00092|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00093|bridge|INFO|bridge br5: using datapath ID 0000000000000005
+2026-10-20T14:17:18Z|00094|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00095|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00096|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00097|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00098|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00099|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00100|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00101|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00102|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00103|bridge|INFO|bridge br1: added interface s1p3 on port 3
+2026-10-20T14:17:18Z|00104|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00105|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00106|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00107|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00108|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00109|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00110|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00111|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00112|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00113|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00114|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00115|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00116|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00117|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00118|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00119|reconnect|INFO|tcp:127.0.0.1:38567: connecting...
+2026-10-20T14:17:18Z|00120|reconnect|INFO|tcp:127.0.0.1:38567: connected
+2026-10-20T14:17:18Z|00121|bridge|INFO|bridge br2: added interface s2p1 on port 1
+2026-10-20T14:17:18Z|00122|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00123|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00124|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00125|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00126|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00127|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00128|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00129|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00130|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00131|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00132|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00133|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00134|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00135|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00136|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00137|bridge|INFO|bridge br2: added interface s2p2 on port 2
+2026-10-20T14:17:18Z|00138|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00139|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00140|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00141|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00142|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00143|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00144|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00145|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00146|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00147|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00148|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00149|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00150|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00151|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00152|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00153|reconnect|INFO|tcp:127.0.0.1:35117: connecting...
+2026-10-20T14:17:18Z|00154|reconnect|INFO|tcp:127.0.0.1:35117: connected
+2026-10-20T14:17:18Z|00155|bridge|INFO|bridge br4: added interface s4p3 on port 3
+2026-10-20T14:17:18Z|00156|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00157|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00158|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00159|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00160|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00161|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00162|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00163|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00164|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00165|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00166|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00167|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00168|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00169|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00170|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00171|bridge|INFO|bridge br1: added interface s1p4 on port 4
+2026-10-20T14:17:18Z|00172|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00173|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00174|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00175|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00176|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00177|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00178|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00179|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00180|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00181|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00182|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00183|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00184|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00185|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00186|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00187|reconnect|INFO|tcp:127.0.0.1:44875: connecting...
+2026-10-20T14:17:18Z|00188|reconnect|INFO|tcp:127.0.0.1:44875: connected
+2026-10-20T14:17:18Z|00189|bridge|INFO|bridge br3: added interface s3p1 on port 1
+2026-10-20T14:17:18Z|00190|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00191|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00192|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00193|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00194|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00195|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00196|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00197|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00198|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00199|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00200|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00201|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00202|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00203|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00204|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00205|bridge|INFO|bridge br3: added interface s3p2 on port 2
+2026-10-20T14:17:18Z|00206|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00207|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00208|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00209|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00210|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00211|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00212|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00213|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00214|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00215|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00216|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00217|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00218|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00219|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00220|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00221|reconnect|INFO|tcp:127.0.0.1:59877: connecting...
+2026-10-20T14:17:18Z|00222|reconnect|INFO|tcp:127.0.0.1:59877: connected
+2026-10-20T14:17:18Z|00223|bridge|INFO|bridge br4: added interface s4p4 on port 4
+2026-10-20T14:17:18Z|00224|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00225|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00226|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00227|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00228|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00229|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00230|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00231|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00232|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00233|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00234|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00235|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00236|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00237|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00238|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00239|bridge|INFO|bridge br1: added interface s1p5 on port 5
+2026-10-20T14:17:18Z|00240|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00241|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00242|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00243|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00244|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00245|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00246|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00247|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00248|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00249|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00250|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00251|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00252|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00253|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00254|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00255|reconnect|INFO|tcp:127.0.0.1:35779: connecting...
+2026-10-20T14:17:18Z|00256|reconnect|INFO|tcp:127.0.0.1:35779: connected
+2026-10-20T14:17:18Z|00257|bridge|INFO|bridge br5: added interface s5p1 on port 1
+2026-10-20T14:17:18Z|00258|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00259|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00260|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00261|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00262|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00263|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00264|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00265|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00266|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00267|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00268|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00269|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00270|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00271|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00272|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00273|bridge|INFO|bridge br5: added interface s5p2 on port 2
+2026-10-20T14:17:18Z|00274|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00275|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00276|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00277|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00278|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00279|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00280|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00281|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00282|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00283|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00284|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00285|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00286|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00287|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00288|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00289|reconnect|INFO|tcp:127.0.0.1:37155: connecting...
+2026-10-20T14:17:18Z|00290|reconnect|INFO|tcp:127.0.0.1:37155: connected
+2026-10-20T14:17:18Z|00291|bridge|INFO|bridge br4: added interface s4p5 on port 5
+2026-10-20T14:17:18Z|00292|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00293|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00294|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00295|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00296|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00297|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00298|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00299|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00300|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00301|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00302|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00303|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00304|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00305|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00306|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00307|bridge|INFO|bridge br1: added interface s1p1 on port 1
+2026-10-20T14:17:18Z|00308|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00309|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00310|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00311|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00312|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00313|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00314|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00315|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00316|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00317|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00318|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00319|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00320|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00321|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00322|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00323|bridge|INFO|bridge br1: added interface s1p2 on port 2
+2026-10-20T14:17:18Z|00324|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00325|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00326|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00327|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00328|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00329|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00330|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00331|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00332|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00333|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00334|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00335|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00336|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00337|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00338|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00339|bridge|INFO|bridge br4: added interface s4p1 on port 1
+2026-10-20T14:17:18Z|00340|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00341|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00342|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00343|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00344|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00345|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00346|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00347|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00348|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00349|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00350|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00351|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00352|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00353|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00354|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00355|bridge|INFO|bridge br4: added interface s4p2 on port 2
+2026-10-20T14:17:18Z|00356|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00357|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00358|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00359|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00360|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00361|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00362|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00363|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00364|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00365|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00366|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00367|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00368|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00369|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00370|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00371|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00372|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00373|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00374|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00375|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00376|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00377|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00378|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00379|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00380|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00381|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00382|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00383|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00384|rconn|INFO|br1<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:18Z|00385|rconn|WARN|br1<->tcp:127.0.0.1:40933: connection failed (Connection refused)
+2026-10-20T14:17:18Z|00386|rconn|INFO|br1<->tcp:127.0.0.1:40933: waiting 1 seconds before reconnect
+2026-10-20T14:17:18Z|00387|connmgr|INFO|br1: added primary controller "tcp:127.0.0.1:40933"
+2026-10-20T14:17:18Z|00388|connmgr|INFO|br1: added service controller "ptcp:43771:127.0.0.1"
+2026-10-20T14:17:18Z|00389|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00390|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00391|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00392|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00393|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00394|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00395|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00396|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00397|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00398|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00399|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00400|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00401|rconn|INFO|br2<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:18Z|00402|rconn|WARN|br2<->tcp:127.0.0.1:40933: connection failed (Connection refused)
+2026-10-20T14:17:18Z|00403|rconn|INFO|br2<->tcp:127.0.0.1:40933: waiting 1 seconds before reconnect
+2026-10-20T14:17:18Z|00404|connmgr|INFO|br2: added primary controller "tcp:127.0.0.1:40933"
+2026-10-20T14:17:18Z|00405|connmgr|INFO|br2: added service controller "ptcp:35947:127.0.0.1"
+2026-10-20T14:17:18Z|00406|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00407|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00408|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00409|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00410|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00411|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00412|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00413|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00414|connmgr|INFO|br3: added service controller "ptcp:41549:127.0.0.1"
+2026-10-20T14:17:18Z|00415|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00416|rconn|INFO|br3<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:18Z|00417|rconn|WARN|br3<->tcp:127.0.0.1:40933: connection failed (Connection refused)
+2026-10-20T14:17:18Z|00418|rconn|INFO|br3<->tcp:127.0.0.1:40933: waiting 1 seconds before reconnect
+2026-10-20T14:17:18Z|00419|connmgr|INFO|br3: added primary controller "tcp:127.0.0.1:40933"
+2026-10-20T14:17:18Z|00420|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00421|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00422|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00423|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00424|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00425|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00426|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00427|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00428|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00429|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00430|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00431|connmgr|INFO|br4: added service controller "ptcp:57443:127.0.0.1"
+2026-10-20T14:17:18Z|00432|rconn|INFO|br4<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:18Z|00433|rconn|WARN|br4<->tcp:127.0.0.1:40933: connection failed (Connection refused)
+2026-10-20T14:17:18Z|00434|rconn|INFO|br4<->tcp:127.0.0.1:40933: waiting 1 seconds before reconnect
+2026-10-20T14:17:18Z|00435|connmgr|INFO|br4: added primary controller "tcp:127.0.0.1:40933"
+2026-10-20T14:17:18Z|00436|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00437|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00438|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00439|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00440|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00441|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00442|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00443|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00444|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00445|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00446|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00447|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00448|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00449|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00450|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00451|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00452|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00453|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br4.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00454|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00455|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00456|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br3.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00457|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00458|rconn|INFO|br5<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:18Z|00459|rconn|WARN|br5<->tcp:127.0.0.1:40933: connection failed (Connection refused)
+2026-10-20T14:17:18Z|00460|rconn|INFO|br5<->tcp:127.0.0.1:40933: waiting 1 seconds before reconnect
+2026-10-20T14:17:18Z|00461|connmgr|INFO|br5: added primary controller "tcp:127.0.0.1:40933"
+2026-10-20T14:17:18Z|00462|connmgr|INFO|br5: added service controller "ptcp:40089:127.0.0.1"
+2026-10-20T14:17:18Z|00463|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00464|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br5.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00465|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00466|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00467|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br2.snoop: Operation not permitted
+2026-10-20T14:17:18Z|00468|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.mgmt: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00469|stream_unix|ERR|/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: binding failed: Operation not permitted
+2026-10-20T14:17:18Z|00470|connmgr|ERR|failed to listen on punix:/workspace/scratch/5fea1725a4b0/gns3_sdn_hybrid_v05/validation/final_congestion/runtime/br1.snoop: Operation not permitted
+2026-10-20T14:17:19Z|00471|rconn|INFO|br4<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:19Z|00472|rconn|INFO|br3<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:19Z|00473|rconn|INFO|br5<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:19Z|00474|rconn|INFO|br2<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:19Z|00475|rconn|INFO|br1<->tcp:127.0.0.1:40933: connecting...
+2026-10-20T14:17:20Z|00476|rconn|INFO|br4<->tcp:127.0.0.1:40933: connected
+2026-10-20T14:17:20Z|00477|rconn|INFO|br3<->tcp:127.0.0.1:40933: connected
+2026-10-20T14:17:20Z|00478|rconn|INFO|br5<->tcp:127.0.0.1:40933: connected
+2026-10-20T14:17:20Z|00479|rconn|INFO|br2<->tcp:127.0.0.1:40933: connected
+2026-10-20T14:17:20Z|00480|rconn|INFO|br1<->tcp:127.0.0.1:40933: connected
+2026-10-20T14:17:21Z|00481|ofproto_dpif_xlate|INFO|/proc/sys/net/core/netdev_max_backlog: open failed (No such file or directory)
+2026-10-20T14:17:26Z|00001|fatal_signal(urcu3)|WARN|terminating with signal 15 (Terminated)

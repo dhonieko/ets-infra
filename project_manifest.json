@@ -1,0 +1,12 @@
+{
+  "project_id": "f01ce90a-a993-4b27-9d34-87c4d84781c8",
+  "compute_id": "local",
+  "docker_images": [
+    "sdn-lab/controller:0.5",
+    "sdn-lab/node:0.5"
+  ],
+  "nodes": 11,
+  "links": 20,
+  "official_schema_version": "v2.2.55",
+  "topology_revision": 9
+}

@@ -1,0 +1,7 @@
+unix_s,mode,action,links,reason
+1792505835.435343,actuate,sleep,L3,"no flow references, idle hold, connectivity and break-even passed"
+1792505835.6866956,actuate,sleep,L4,"no flow references, idle hold, connectivity and break-even passed"
+1792505835.9383574,actuate,sleep,L5,"no flow references, idle hold, connectivity and break-even passed"
+1792505836.1897273,actuate,sleep,L6,"no flow references, idle hold, connectivity and break-even passed"
+1792505837.0061538,actuate,wake,"L3,L4",M2 no eligible active path; wait for wake confirmation and fresh stats
+1792505837.2693758,actuate,wake,"L5,L6",M2 no eligible active path; wait for wake confirmation and fresh stats

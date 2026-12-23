@@ -1,0 +1,6 @@
+unix_s,mode,action,links,reason
+1792505546.0466232,actuate,sleep,L3,"no flow references, idle hold, connectivity and break-even passed"
+1792505546.2981067,actuate,sleep,L4,"no flow references, idle hold, connectivity and break-even passed"
+1792505546.5500844,actuate,sleep,L5,"no flow references, idle hold, connectivity and break-even passed"
+1792505546.8020062,actuate,sleep,L6,"no flow references, idle hold, connectivity and break-even passed"
+1792505548.0609722,actuate,wake,"L3,L4",sustained utilization above wake threshold

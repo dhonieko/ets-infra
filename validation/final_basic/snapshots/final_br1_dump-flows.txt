@@ -1,0 +1,12 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=2.367s, table=0, n_packets=0, n_bytes=0, priority=100,ipv6 actions=drop
+ cookie=0x0, duration=2.367s, table=0, n_packets=0, n_bytes=0, priority=100,dl_type=0x88cc actions=drop
+ cookie=0xea00000000000001, duration=0.897s, table=0, n_packets=1, n_bytes=80, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10001,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000002, duration=0.785s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10002,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000003, duration=0.674s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10003,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000004, duration=0.561s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10004,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000005, duration=0.451s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10005,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000006, duration=0.340s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10006,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000007, duration=0.227s, table=0, n_packets=0, n_bytes=0, idle_timeout=30, priority=10,udp,in_port=1,dl_src=02:00:00:00:00:01,dl_dst=02:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=10007,tp_dst=5001 actions=output:3
+ cookie=0xea00000000000008, duration=0.104s, table=0, n_packets=1, n_bytes=80, idle_timeout=30, priority=10,udp,in_port=4,dl_src=02:00:00:00:00:03,dl_dst=02:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1,tp_src=5001,tp_dst=10001 actions=output:1
+ cookie=0x0, duration=2.367s, table=0, n_packets=8, n_bytes=620, priority=0 actions=CONTROLLER:65535

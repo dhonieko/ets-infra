@@ -1,0 +1,132 @@
+{
+  "poll_seconds": 0.25,
+  "links": [
+    {
+      "a": 1,
+      "a_port": 3,
+      "b": 2,
+      "b_port": 1,
+      "capacity_mbps": 0.005,
+      "id": "L1",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    },
+    {
+      "a": 2,
+      "a_port": 2,
+      "b": 4,
+      "b_port": 3,
+      "capacity_mbps": 0.005,
+      "id": "L2",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    },
+    {
+      "a": 1,
+      "a_port": 4,
+      "b": 3,
+      "b_port": 1,
+      "capacity_mbps": 0.005,
+      "id": "L3",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    },
+    {
+      "a": 3,
+      "a_port": 2,
+      "b": 4,
+      "b_port": 4,
+      "capacity_mbps": 0.005,
+      "id": "L4",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    },
+    {
+      "a": 1,
+      "a_port": 5,
+      "b": 5,
+      "b_port": 1,
+      "capacity_mbps": 0.005,
+      "id": "L5",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    },
+    {
+      "a": 5,
+      "a_port": 2,
+      "b": 4,
+      "b_port": 5,
+      "capacity_mbps": 0.005,
+      "id": "L6",
+      "port_active_w": 1.0,
+      "port_sleep_w": 0.1
+    }
+  ],
+  "hosts": [
+    {
+      "name": "h1",
+      "ip": "10.0.0.1",
+      "mac": "02:00:00:00:00:01",
+      "switch": 1,
+      "port": 1,
+      "capacity_mbps": 1000
+    },
+    {
+      "name": "h2",
+      "ip": "10.0.0.2",
+      "mac": "02:00:00:00:00:02",
+      "switch": 1,
+      "port": 2,
+      "capacity_mbps": 1000
+    },
+    {
+      "name": "h3",
+      "ip": "10.0.0.3",
+      "mac": "02:00:00:00:00:03",
+      "switch": 4,
+      "port": 1,
+      "capacity_mbps": 1000
+    },
+    {
+      "name": "h4",
+      "ip": "10.0.0.4",
+      "mac": "02:00:00:00:00:04",
+      "switch": 4,
+      "port": 2,
+      "capacity_mbps": 1000
+    }
+  ],
+  "energy": {
+    "illustrative_only": true,
+    "switch_base_w": 20.0,
+    "expected_idle_seconds": 60.0,
+    "transition_j_per_link": 1.0,
+    "idle_hold_seconds": 2,
+    "minimum_dwell_seconds": 0.5,
+    "transition_timeout_seconds": 4,
+    "stats_max_age_seconds": 2,
+    "flow_max_age_seconds": 2,
+    "startup_grace_seconds": 2,
+    "wake_threshold": 0.75,
+    "wake_consecutive_samples": 3,
+    "max_utilization": 0.9,
+    "utilization_penalty_w": 1.0
+  },
+  "aco": {
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.1,
+    "tau_initial": 1.0,
+    "tau_seed": 5.0,
+    "tau_min": 0.05,
+    "tau_max": 10.0,
+    "q": 1.0,
+    "ants": 16,
+    "iterations": 3,
+    "exploration": 0.1,
+    "seed": 42,
+    "energy_scale_w": 1.0,
+    "max_pairs": 128
+  },
+  "integration_profile": "fast"
+}

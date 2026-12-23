@@ -1,0 +1,9 @@
+five_real_openflow_connections PASS
+proxy_arp_forwarding PASS
+first_flow_committed_dijkstra_seed PASS
+six_additional_flows_committed_by_aco PASS
+existing_flow_forwarded_without_new_decision PASS
+reverse_direction_forwarding PASS
+pheromone_recorded PASS
+shadow_all_core_links_active PASS
+no_barrier_timeout_or_energy_fault PASS

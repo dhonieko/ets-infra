@@ -1,0 +1,74 @@
+unix_s,event,detail
+1792505542.0219798,M1_start,actuate=True illustrative_power=True
+1792505542.0223467,M2_start,"{""alpha"": 1.0, ""ants"": 16, ""beta"": 2.0, ""energy_scale_w"": 1.0, ""exploration"": 0.1, ""iterations"": 3, ""max_pairs"": 128, ""q"": 1.0, ""rho"": 0.1, ""seed"": 42, ""tau_initial"": 1.0, ""tau_max"": 10.0, ""tau_min"": 0.05, ""tau_seed"": 5.0}"
+1792505543.3326812,invalidate,switch connect 4
+1792505543.3333218,invalidate,switch connect 2
+1792505543.3334959,invalidate,switch connect 3
+1792505543.333663,invalidate,switch connect 5
+1792505543.3338375,invalidate,switch connect 1
+1792505543.3346949,port,2:4294967294 up=True managed=False
+1792505543.3348162,invalidate,external or initial port event 2:4294967294
+1792505543.3348503,port,2:1 up=True managed=False
+1792505543.3349292,invalidate,external or initial port event 2:1
+1792505543.3349533,port,2:2 up=True managed=False
+1792505543.3350267,invalidate,external or initial port event 2:2
+1792505543.3350558,port,4:1 up=True managed=False
+1792505543.3351614,invalidate,external or initial port event 4:1
+1792505543.3351884,port,4:4 up=True managed=False
+1792505543.3352656,invalidate,external or initial port event 4:4
+1792505543.3352928,port,4:4294967294 up=True managed=False
+1792505543.3353677,invalidate,external or initial port event 4:4294967294
+1792505543.3353925,port,4:2 up=True managed=False
+1792505543.3354669,invalidate,external or initial port event 4:2
+1792505543.3354907,port,4:5 up=True managed=False
+1792505543.335586,invalidate,external or initial port event 4:5
+1792505543.3356152,port,4:3 up=True managed=False
+1792505543.335693,invalidate,external or initial port event 4:3
+1792505543.335706,link_state,L2=ACTIVE
+1792505543.336857,port,1:1 up=True managed=False
+1792505543.336996,invalidate,external or initial port event 1:1
+1792505543.337036,port,1:4 up=True managed=False
+1792505543.33716,invalidate,external or initial port event 1:4
+1792505543.3371952,port,1:4294967294 up=True managed=False
+1792505543.337274,invalidate,external or initial port event 1:4294967294
+1792505543.337301,port,1:2 up=True managed=False
+1792505543.3373773,invalidate,external or initial port event 1:2
+1792505543.3374043,port,1:5 up=True managed=False
+1792505543.3374805,invalidate,external or initial port event 1:5
+1792505543.3375068,port,1:3 up=True managed=False
+1792505543.337582,invalidate,external or initial port event 1:3
+1792505543.3375916,link_state,L1=ACTIVE
+1792505543.3376236,port,3:4294967294 up=True managed=False
+1792505543.3382545,invalidate,external or initial port event 3:4294967294
+1792505543.3383117,port,3:1 up=True managed=False
+1792505543.3383949,invalidate,external or initial port event 3:1
+1792505543.3384092,link_state,L3=ACTIVE
+1792505543.338437,port,3:2 up=True managed=False
+1792505543.3385127,invalidate,external or initial port event 3:2
+1792505543.3385277,link_state,L4=ACTIVE
+1792505543.3385575,port,5:4294967294 up=True managed=False
+1792505543.3386338,invalidate,external or initial port event 5:4294967294
+1792505543.3386662,port,5:1 up=True managed=False
+1792505543.3387392,invalidate,external or initial port event 5:1
+1792505543.3387556,link_state,L5=ACTIVE
+1792505543.3387752,port,5:2 up=True managed=False
+1792505543.338853,invalidate,external or initial port event 5:2
+1792505543.3389437,link_state,L6=ACTIVE
+1792505546.049827,port,1:4 up=False managed=True
+1792505546.050272,port,3:1 up=False managed=True
+1792505546.0502846,link_state,L3=SLEEP
+1792505546.2992985,port,4:4 up=False managed=True
+1792505546.3007705,port,3:2 up=False managed=True
+1792505546.300787,link_state,L4=SLEEP
+1792505546.553025,port,5:1 up=False managed=True
+1792505546.5536196,port,1:5 up=False managed=True
+1792505546.5536401,link_state,L5=SLEEP
+1792505546.8052106,port,5:2 up=False managed=True
+1792505546.806105,port,4:5 up=False managed=True
+1792505546.8061302,link_state,L6=SLEEP
+1792505548.0660217,port,1:4 up=True managed=True
+1792505548.0665693,port,3:2 up=True managed=True
+1792505548.066638,port,3:1 up=True managed=True
+1792505548.066657,link_state,L3=ACTIVE
+1792505548.0668962,port,4:4 up=True managed=True
+1792505548.066912,link_state,L4=ACTIVE

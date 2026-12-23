@@ -1,0 +1,22 @@
+ip link set eth0 up
+ip addr replace 192.168.56.11/24 dev eth0
+ovs-vsctl --may-exist add-br br0
+ovs-vsctl set bridge br0 protocols=OpenFlow13 other-config:datapath-id=0000000000000001 other-config:disable-in-band=true stp_enable=false
+ovs-vsctl set-fail-mode br0 secure
+ovs-vsctl set-controller br0 tcp:192.168.56.10:6653
+ip link set eth1 up
+ovs-vsctl --may-exist add-port br0 eth1 -- set interface eth1 ofport_request=1
+tc qdisc replace dev eth1 root tbf rate 1000mbit burst 1mb latency 50ms
+ip link set eth2 up
+ovs-vsctl --may-exist add-port br0 eth2 -- set interface eth2 ofport_request=2
+tc qdisc replace dev eth2 root tbf rate 1000mbit burst 1mb latency 50ms
+ip link set eth3 up
+ovs-vsctl --may-exist add-port br0 eth3 -- set interface eth3 ofport_request=3
+tc qdisc replace dev eth3 root tbf rate 100mbit burst 64kb latency 50ms
+ip link set eth4 up
+ovs-vsctl --may-exist add-port br0 eth4 -- set interface eth4 ofport_request=4
+tc qdisc replace dev eth4 root tbf rate 100mbit burst 64kb latency 50ms
+ip link set eth5 up
+ovs-vsctl --may-exist add-port br0 eth5 -- set interface eth5 ofport_request=5
+tc qdisc replace dev eth5 root tbf rate 100mbit burst 64kb latency 50ms
+ip link set br0 up
